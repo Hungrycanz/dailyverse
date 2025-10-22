@@ -1,0 +1,65 @@
+body {
+  background-image: url('Undecorated.jpg');
+  background-size: cover;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid #000;
+  border-radius: 10px;
+  background-color: rgba(0, 0, 0, 0.5);
+  max-width: 500px;
+  width: 100%;
+  padding: 20px;
+}
+
+.search, .reminder {
+  background: rgba(14, 148, 66, 0.9);
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 15px;
+  width: 90%;
+  border: 1px solid white;
+}
+
+.result, .reminder-text {
+  display: block;
+  background: white;
+  color: black;
+  padding: 10px;
+  border-radius: 5px;
+  margin-top: 10px;
+  font-family: Amiri;
+  font-size: 28px;
+}
+
+.search form label{
+font-weight: bold;
+
+}
+
+.search form input{
+  border: 1px solid black;
+  border-radius: 5px;
+  max-width: fit-content;
+  background-color: rgba(245, 245, 245, 0.308);
+}
+
+.search form button{
+  width: 100%;
+  padding: 5px;
+  margin-top: 10px;
+  font-size: large;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 5px;
+}
